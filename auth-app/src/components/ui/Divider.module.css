@@ -1,0 +1,18 @@
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-default);
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}

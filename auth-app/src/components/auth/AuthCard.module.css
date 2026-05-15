@@ -1,0 +1,8 @@
+.card {
+  flex: 1;
+  background: var(--surface-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2.5rem;
+}

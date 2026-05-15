@@ -1,0 +1,4 @@
+# RBAC Utilities
+# checkPermission.js - Check if user has specific permission
+# hasRole.js - Check if user has specific role
+# canAccess.js - Check if user can access resource

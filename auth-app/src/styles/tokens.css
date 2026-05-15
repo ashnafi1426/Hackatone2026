@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap');
+
+:root {
+  /* Brand Colors */
+  --brand-blue:        #1A56A0;
+  --brand-blue-dark:   #0F3A72;
+  --brand-blue-light:  #3A7BC8;
+  --brand-gold:        #F5A623;
+  --brand-gold-dark:   #D4881A;
+  --brand-gold-light:  #FBCB6E;
+
+  /* Surfaces */
+  --surface-page:      #F4F7FC;
+  --surface-card:      #FFFFFF;
+  --surface-input:     #FFFFFF;
+  --surface-muted:     #EEF3FA;
+
+  /* Text */
+  --text-primary:      #0D2545;
+  --text-secondary:    #4A6080;
+  --text-muted:        #8EA3BF;
+  --text-on-dark:      #FFFFFF;
+  --text-on-gold:      #7A4A00;
+
+  /* Borders */
+  --border-default:    #D5E1F0;
+  --border-focus:      #1A56A0;
+  --border-error:      #E53E3E;
+
+  /* Gradients */
+  --grad-panel: linear-gradient(145deg, #0F3A72 0%, #1A56A0 45%, #2568BB 75%, #1A56A0 100%);
+
+  /* Shadows */
+  --shadow-card:   0 8px 40px rgba(26,86,160,0.10);
+  --shadow-btn:    0 4px 16px rgba(245,166,35,0.35);
+  --shadow-input:  0 0 0 3px rgba(26,86,160,0.12);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Sora', sans-serif;
+
+  /* Radius */
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  28px;
+}

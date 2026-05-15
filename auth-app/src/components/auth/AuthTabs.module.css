@@ -1,0 +1,28 @@
+.tabs {
+  display: flex;
+  background: var(--surface-muted);
+  border-radius: var(--radius-md);
+  padding: 4px;
+  margin-bottom: 2rem;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  border-radius: 9px;
+  transition: all 0.2s;
+}
+
+.tab:hover:not(.active) {
+  color: var(--brand-blue);
+}
+
+.tab.active {
+  background: var(--surface-card);
+  color: var(--brand-blue-dark);
+  box-shadow: 0 2px 8px rgba(26,86,160,0.10);
+}

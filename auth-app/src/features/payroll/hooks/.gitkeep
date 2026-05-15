@@ -1,0 +1,5 @@
+# Payroll Hooks
+# usePayroll.js - Fetch and manage payroll data
+# useGeneratePayroll.js - Generate payroll
+# useApprovePayroll.js - Approve payroll
+# useTriggerTransfer.js - Trigger transfer

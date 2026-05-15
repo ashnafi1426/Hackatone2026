@@ -1,0 +1,4 @@
+# Approver/Manager Components
+# PayrollApprovalList.jsx - List of payrolls to approve
+# ApprovalCard.jsx - Individual payroll approval card
+# ApproverDashboard.jsx - Approver overview dashboard

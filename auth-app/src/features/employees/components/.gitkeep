@@ -1,0 +1,5 @@
+# Employee Components
+# EmployeeList.jsx - List all employees
+# EmployeeForm.jsx - Add/Edit employee form
+# EmployeeCard.jsx - Employee card component
+# EmployeeDetails.jsx - Employee details view

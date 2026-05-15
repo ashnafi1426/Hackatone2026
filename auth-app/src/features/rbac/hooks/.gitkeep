@@ -1,0 +1,4 @@
+# RBAC Hooks
+# useRole.js - Hook to get current user role
+# usePermissions.js - Hook to check user permissions
+# useRoleGuard.js - Hook for role-based component rendering

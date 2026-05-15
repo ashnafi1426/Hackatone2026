@@ -1,0 +1,38 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  background: var(--surface-page);
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+/* On larger screens: 45/55 split */
+@media (min-width: 900px) {
+  .shell {
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .container {
+    max-width: 1020px;
+    min-height: 680px;
+    height: auto;
+    border-radius: var(--radius-xl);
+  }
+}
+
+/* Mobile: stack vertically, brand panel hidden */
+@media (max-width: 899px) {
+  .container {
+    flex-direction: column;
+  }
+}

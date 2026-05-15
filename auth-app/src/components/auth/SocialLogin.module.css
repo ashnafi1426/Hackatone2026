@@ -1,0 +1,22 @@
+.btn {
+  width: 100%;
+  padding: 12px 20px;
+  background: var(--surface-card);
+  border: 1.5px solid var(--border-default);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  border-color: var(--brand-blue-light);
+  background: var(--surface-muted);
+  box-shadow: 0 2px 10px rgba(26,86,160,0.08);
+}

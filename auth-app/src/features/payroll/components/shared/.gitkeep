@@ -1,0 +1,6 @@
+# Shared Payroll Components
+# PayrollTable.jsx - Payroll data table
+# PayrollCard.jsx - Payroll card component
+# PayrollDetails.jsx - Payroll details view
+# PayrollStatus.jsx - Payroll status badge
+# PayrollFilters.jsx - Filter payroll data

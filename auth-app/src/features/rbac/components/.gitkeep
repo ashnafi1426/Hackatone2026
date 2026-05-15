@@ -1,0 +1,4 @@
+# RBAC Components
+# ProtectedRoute.jsx - Route protection based on roles
+# RoleGuard.jsx - Component-level role protection
+# PermissionGate.jsx - Permission-based rendering
